@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="{% static 'css/home1.css' %}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="{% static 'bootstrap-5.3.8-dist/css/bootstrap.min.css' %}"> 
+
+<style>
+  .d .img:hover{
+   transform: scale(1.0); 
+    animation:ani1 2s ease 1s normal;
+  }
+    @keyframes ani1{
+    from{
+          
+         display: none;
+        }
+    }
+    to{  
+        display: block;
+    }
+        
+
+/* .d div{
+    animation:ani1 2s ease 1s 1s normal ; 
+}
+@keyframes ani1{
+    from{
+        .d h6{
+        display: none;
+        }
+    }
+    to{
+        .d:hover{
+            .d h6{
+                display: block;
+            }
+            
+        
+        } 
+
+    }
+}  */
+</style>
+</head>
+<body>
+   <header>
+    <div class="a" >
+        <h1>elixir</h1>
+        <h6 style="color: white;background-color: rgb(30, 30, 44);border-radius: 10px;float: left;font-size:xx-small;">the legal experts</h6>
+        <div>
+        <table class="table table-border-none ">
+            <tr style="float: right;">
+                <td style="border-right: 1px solid rgb(30, 30, 44);padding-top: 0;">
+                    <h4><i class="fa-regular fa-clock"></i>9.30 - 19.20</h4>
+                    <h5 style="font-size: x-small;">Our Opening Hours Mon-Sat</h5>
+                </td>
+                <td style="border-right: 1px solid rgb(30, 30, 44);padding-top: 0;">
+                    <h4><i class="fa-regular fa-headphones"></i>+91 9137045481</h4>
+                    <h5 style="font-size: x-small;">Call Us For Consultation</h5>
+                </td>
+            </tr>
+        </table>  
+    </div></div>
+</header>
+<section>
+<div class="b">
+  <ul class="nav" style="gap: 0px;">
+  <li class="nav-item" >
+    <a class="nav-link active" aria-current="page" href="/">HOME</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="/about1/">ABOUT US</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="/ourexpertise1/">OUR EXPERTISE</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link " href="/career1/">CAREER</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link " href="/blog1/">BLOG</a>
+  </li>
+  <li class="nav-item">
+    <a style="padding: 5px;" class="nav-link " href="/contactus1/">
+        <button>CONTACT US</button></a>
+  </li>
+</ul>
+</div>
+<section>
+  
+</section>
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000" data-bs-wrap="true">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{% static 'picture/f1.jpg' %}" class="d-block w-100" alt="" >
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'picture/f2.jpg' %}" class="d-block w-100" alt="">
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'picture/f3.jpg' %}" class="d-block w-100" alt="">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    
+  
+</section>
+<section>
+  <div class="d">
+  <div class="container-fluid text-center" >
+    <div class="row row-cols-1 row-cols-sm-3 row-cols-md-6">
+      <div class="col" style="height: 250px;color: white;background-color: rgb(30, 30, 44);"><img src="{% static 'picture/civil litigation.png' %}" alt=""  width="100px" height="100px">CIVIL LITIGATION <div><h6 style="display: none;">Representation in civil litigation cases.</h6></div></div>
+      <div class="col" style="height: 250px;color: white;background-color: rgb(30, 30, 44);"><img src="{% static 'picture/bankf.png' %}" alt="" width="100px" height="100px" >BANKRUPTCY <div><h6 style="display: none;">Representation in bankrupt cases.</h6></div></div>
+      <div class="col" style="height: 250px;color: white;background-color: rgb(30, 30, 44);"><img src="{% static 'picture/home4.png' %}" alt="" width="100px" height="100px">CRIMINAL LITIGATION <div><h6 style="display: none;">Represntation in criminal litigation cases.</h6></div></div>
+      <div class="col" style="height: 250px;color: white;background-color: rgb(30, 30, 44);"><img src="{% static 'picture/home3.png' %}" alt="" width="100px" height="100px">ESTATE PLANNING <div><h6 style="display: none;">Representation in estate planning cases.</h6></div></div>
+      <div class="col" style="height: 250px;color: white;background-color: rgb(30, 30, 44);"><img src="{% static 'picture/home5.webp' %}" alt="" width="100px" height="100px">DISPUTE RESOLUTION <div> <h6 style="display: none;"> Representation in dispute resolution in cases.</h6></div></div>
+      <div class="col" style="height: 250px;color: white;background-color: rgb(30, 30, 44);"><img src="{% static 'picture/home6.webp' %}" alt="" width="100px" height="100px">CAPITAL MARKET <div><h6 style="display: none;">Representation in capital market in cases.</h6></div></div>
+    </div>
+  </div>
+</div>
+</section>
+<br><br>
+<section>
+    <div class="e">
+        <h3 style="text-align: center;">TOUGHEST DEFENSE LAWYERS WITH BEST RESULTS</h3>
+    </div>
+</section>
+
+
+<br>
+<section>
+    <div class="f">
+        <div class="container-fluid text-center" >
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 " >
+    <div class="col position-relative"><img  src="{% static 'picture/f1.jpg' %}" alt="" width="200px" height="250px" >
+    <i class="fa-solid fa-business-time position-absolute" style="top:-5px;background-color: salmon;"></i>
+    <h6 class="position-absolute bottom-0 end-0 " style="text-align: center;color: white;background-color:rgb(30, 30, 44) ;">IN THE COURT OF LAW <div> criminal law</div></h6></div>
+    <div class="col position-relative"> <img  src="{% static 'picture/f2.jpg' %}" alt=""  width="200px" height="250px">
+    <i class="fa-solid fa-shield-halved position-absolute" style="top: -5px;background-color: salmon;"></i>
+    <h6 class="position-absolute bottom-0 end-0" style="text-align: center; color: white;background-color:rgb(30, 30, 44);">INSURANCE <div>medical malpractice</div></h6></div>
+    <div class="col position-relative"><img src="{% static 'picture/f3.jpg' %}" alt="" width="200px" height="250px" >
+    <i class="fa-solid fa-square-poll-vertical position-absolute" style="top: -5px; background-color: salmon;"></i>
+    <h6 class="position-absolute bottom-0 end-0" style="text-align: center ;color: white;background-color:rgb(30, 30, 44)">DISPUTE RESOLUTION <div> arbitration</div></h6></div>
+    <div class="col position-relative"><img src="{% static 'picture/f4.jpg' %}" alt="" width="200px" height="250px" >
+    <i class="fa-regular fa-house  position-absolute" style="top: -5px;background-color: salmon;"></i>
+    <h6 class="position-absolute bottom-0 end-0" style="text-align: center;color: white;background-color:rgb(30, 30, 44)">REAL ESTATE <div> real estate law</div></h6></div>
+  </div>
+</div>
+</section>
+<br><br><br>
+<section>
+    
+    <div class="g">
+        <div class="g1">
+        <h3 style="text-align: center;">EXPERT TECHNOLOGY,MEDIA & COMMUNICATION LAWYERS</h3>
+        </div>
+        <br>
+        <div class="container-fluid text-center">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4">
+                <div class="row"><img src="{% static 'picture/g1.jpg' %}" alt=""  height="200px " width="30px"></div>
+                <div class="row"><img src="{% static 'picture/g2.jpg' %}" alt=""  height="200px" width="30px"></div>
+                <div class="row"><img src="{% static 'picture/g3.jpg' %}" alt=""  height="200px" width="30px"></div>
+                <div class="row"><img src="{% static 'picture/g4.jpg' %}" alt=""  height="200px" width="30px"></div>
+
+              </div>
+        </div>
+    </div>
+</section>
+<section>
+    <br><br>
+    <div class="h">
+        <h3 style="text-align: center;">WE OFFER A BOARD RANGE OF LEGAL SERVICES</h3>
+        <div>
+            
+    <div class="card-group" >
+    <div class="card" style="border: none;">
+        <img src="{% static 'picture/h1.jpg' %}" alt=""  class="card-img-top" >
+        <div class="card-body" style="text-align: center;">
+        <h5 class="card-title">IN THE COURT OF LAW </h5>
+        <p class="card-text">In conjunction with his vast know-how, our company leverages the robust legal expertise of working in different courts.</p>
+    </div>
+    </div>
+    <div class="card" style="border: none;">
+        <img src="{% static 'picture/h2.jpg' %}" class="card-img-top" alt="...">
+        <div class="card-body">
+        <h5 class="card-title">DIRECT WAY OF JUSTICE</h5>
+        <p class="card-text">Communicate with the clients, coworkers, judges, and other parties involved in the case.</p> 
+    </div>
+  </div>
+  <div class="card" style="border: none;">
+    <img src="{% static 'picture/h3.jpg' %}"  class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">CORPORATE LAWSUITS</h5>
+      <p class="card-text">Provide legal advice and representation to clients in courts, before government agencies, and in private legal matters.</p>
+     
+    </div>
+  </div>
+  <div class="card" style="border: none;">
+    <img src="{% static 'picture/h4.jpg' %}"  class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">PROTECTING BUSINESS</h5>
+      <p class="card-text">Present information to Businesses or others in writing and verbally, and make an argument on their favour.</p>
+     
+    </div>
+  </div>
+</div>
+    </div>
+</section>
+<section>
+    <div class="i">
+        <img src="{% static 'picture/i1.png' %}" alt="" height="300px" width="100%">
+    </div>
+</section>
+<section>
+  <div class="container-fluid text-center" style="border-top: 2px solid salmon;">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4">
+    <div class="col" style="text-align: justify; color:white ;background-color:rgb(30, 30, 44) ;"> <h1>elixir</h1>
+            <h6>the legal experts</h6>
+            <p>Trust, Care and Honouring the connection with our clients have in us and our legal counsel centres everything we do. They attest to the dedication of our staff to provide the greatest care, fast action, highest quality work, and attention to minute details.</p>
+</div>
+    <div class="col" style="text-align: justify; color:white ;background-color:rgb(30, 30, 44) ;text-decoration: none;">  <h4>QUICK LINKS</h4>
+            <br>
+            <a  style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;"href="">HOME</a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">ABOUT US</a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">OUR EXPERTISE </a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">WHY CHOOSE US</a><br>
+            <a  style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;"href="">CAREERS</a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">CONTACT US</a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">BLOG</a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">BEST EMPLOYMENT ATTORNY IN MUMBAI <DIV>-ELIXIR LEGAL SERVICES</DIV></a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">BEST IRS TAX ATTORNY IN MUMBAI <div>-ELIXIR LEGAL SERVICES </div></a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">ANTITRUST LITIGATION LAWYER IN MUMBAI <div>-ELIXIR LEGAL SERVICES </div></a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">CRIMINAL DEFENSE SOLICITORS IN MUMBAI <div>-ELIXIR LEGAL SERVICES </div></a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">MEDIA AND ENTERTAINMENT LAW FIRMS IN MUMBAI <div>-ELIXIR LEGAL SERVICES </div></a><br>
+            <a style="color: white;background-color:rgb(30, 30, 44)  ;text-decoration: none;" href="">LEGAL SERVICES IN MAHARASHTRA <div>-ELIXIR LEGAL SERVICES </div></a><br>
+       </div>
+    <div class="col" style="text-align: justify;color:white ;background-color:rgb(30, 30, 44) ;">   <h4>QUICK CONTACT</h4>
+            <br>
+            <form action="">
+                <input type="text" name="" id="" placeholder="Your name" > <br><br>
+                <input type="email" name="" id="" placeholder="Your Email Address" > <br><br>
+                <input type="phonenumber" name="" id="" placeholder="Your mobile number" > <br><br>
+                <textarea name="" id="" placeholder="Describe your case in briefly." rows="5" cols="20" ></textarea><br>
+                <button style="color: white;background-color: salmon;">CONTACT US NOW</button>
+            </form></div>
+    <div class="col" style="text-align: justify ;color:white ;background-color:rgb(30, 30, 44) ;"><h4>CONTACT US</h4>
+            <br>
+            <h5>02/301, Oval House, British Hotel Lane,
+                Off. Nagindas Master Road,
+                Fort, Mumbai - 400 023</h5><br>
+            <h5><a style="color: salmon; text-decoration: none;" href="">+91 8779560219</a> for Career and Internship Opportunities</h5><br>
+            <h5><a style="color: salmon;text-decoration: none;">+91 9137045481</a> for Legal Advise</h5></div>
+  </div>
+</div>
+</section>
+<section>
+    <div class="k" style=" color: white; text-align: center;">
+        <p style="background-color: rgb(54, 54, 79);">Expert lawyers in Mumbai | Best law firm in Maharashtra | Legal services in Maharashtra |<a style="color: sandybrown;text-decoration: none;" href="">Banking finance lawyer in Mumbai</a>  | Banking law firm in Maharashtra | Best banking lawyers in Maharashtra | Best employment attorney in Mumbai | Top labor and employment law firms in Mumbai | Best employment lawyers in Maharashtra | Best taxation law firms in Mumbai | <a style="color: sandybrown;text-decoration: none;" href="">Best tax attorney in Mumbai</a> | Best IRS tax attorney in Mumbai | Capital markets attorney in Mumbai | Best capital markets law firms in Mumbai | <a style="color: sandybrown;text-decoration: none;" href="">Capital markets lawyer in Mumbai</a> | Best TMT law firms in Mumbai | Leading technology and media lawyers in Mumbai | Media and entertainment law firms in Mumbai |<a style="color: sandybrown;text-decoration: none;" href=""> Best intellectual property lawyers in Mumbai</a> | Intellectual property attorney in Mumbai | Intellectual property law firm in Mumbai | Best insurance law firm in Mumbai | Insurance claims attorney in Mumbai | Insurance defense firms in Mumbai | <a style="color: sandybrown;text-decoration: none;" href="">Best real estate lawyers in Mumbai</a> | Property dispute lawyers in Mumbai | <a style="color: sandybrown;text-decoration: none;" href="">SRA lawyers in Mumbai</a> | Best mergers and acquisitions law firms in Mumbai | Mergers and acquisitions attorney in Mumbai | Mergers and acquisitions law firm in Mumbai | Best criminal lawyers in Mumbai | Criminal defense solicitors in Mumbai | Criminal justice attorneys in Mumbai | Best environmental law firm in Mumbai | Environmental legal services in Mumbai | Environmental attorney in Mumbai | Largest competition law lawyers in Mumbai | Competition & antitrust corporate law firm in Mumbai | Antitrust litigation lawyer in Mumbai | Civil litigation defense attorney in Mumbai | <a style="color: sandybrown;text-decoration: none;" href="">Civil litigation firm in Mumbai</a> | <a style="color: sandybrown;text-decoration: none;" href="">Best civil attorney in Mumbai</a>| <a style="color: sandybrown;text-decoration: none;" href="">Corporate Law Firms in Mumbai</a></p>
+    </div>
+</section>
+<footer>
+    <div class="l" style="background-color: rgb(30, 30, 44); color: white;"><br>
+        <h4 style="text-align: center;">SERVICES</h4>
+        <p style="text-align: center;">Elixir Legal Services offers comprehensive legal services to address diverse client needs. Below is an overview of our key practice areas:</p>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;" href="" >Banking & Finance:</a> Expert services for financial regulations, compliance, and transactions.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;" href="">Taxation Law:</a> Strategic tax planning and dispute resolution.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Employment, Labour & Benefits:</a> Advisory on employment contracts and labour disputes.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Capital Markets:</a> Expert guidance for securities offerings and regulatory compliance.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Technology, Media & Telecommunications (TMT):</a> Legal support for IP, media, and telecom businesses.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Intellectual Property:</a> Protection and enforcement of IP rights.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Insurance:</a> Assistance with insurance claims, disputes, and policy matters.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">SRA Redevelopment & Real Estate Law:</a> Legal support for SRA projects, disputes, and transactions.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Mergers & Acquisitions (M&A):</a> Expert guidance for corporate restructuring and transactions.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Criminal Law:</a> Defense for criminal cases, ensuring fair trials.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Environment:</a> Guidance on environmental compliance and regulations.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Competition & Antitrust Law:</a> Services in antitrust litigation and compliance.</h6>
+        <h6 style="text-align: center;"><a style="color: salmon;text-decoration: none;"href="">Civil Litigation:</a> Representation for civil disputes and legal disputes.</h6>
+    </div>
+  </footer>
+</body>
+</html>

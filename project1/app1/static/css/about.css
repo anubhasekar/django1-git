@@ -1,0 +1,232 @@
+*{
+            padding: 0%;
+            margin: 0%;
+        }
+        .a{
+            background-color: white;
+            color: rgb(60, 60, 82);
+           
+        }
+     
+        .a h1,.a h6{
+            
+            margin-left: 50px;
+            
+        }
+        .a table{
+            float: right;
+            border-right: 5px;
+            margin-right: 50px;
+                        
+        }
+        td{
+             border-right: 2px solid rgb(30, 30, 44);
+        }
+        .b{
+            color: white;
+            text-decoration: none;
+            background-color: rgb(30, 30, 44);
+            margin-right: 10px;
+            padding: 15px;
+            
+        }
+        .b a{
+            margin-left: 40px;
+            color: white;
+            text-decoration: none;
+            background-color: rgb(30, 30, 44);
+            /* padding: 5px; */
+            position: relative;
+        }
+        .b button{
+            position: absolute;
+            background-color: orange;
+            color: white;
+            width: 100px;
+            margin-left: 100px;
+        }
+        .c img{
+            position: relative;
+        }
+        .c h3{
+            position: absolute;
+            top: 300px;
+            padding-left: 380px;
+            color: white;
+            font-size: 30px;
+            
+        }
+      
+      .card{
+        
+        margin: 20px;
+        left: 5px;
+        right: 5px;
+        border: none;
+       }
+    .card-container{
+            padding-top: 20px;
+            padding-bottom: 20px;
+            display: flex;
+            gap: none;
+            flex-direction: row;
+            margin-top: 100px; 
+            text-align: center;  
+            color: white; 
+            background-color:rgb(30, 30, 44);
+            border-top: 4px solid salmon;
+           
+       }
+       .card-content{
+        padding-top: 20px;
+        line-height: 25px;
+        
+       }
+    
+       .e h3,p{
+            text-align: center;
+            line-height: 20px;
+        }
+        mark{
+            background-color: white;
+            color: sandybrown;
+        }
+        .e p{
+            color: gray;
+        }
+
+        .j{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 10px;
+        padding: 10px;
+        background-color: rgb(28, 22, 22);
+        color: white;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        
+       }
+       .j1 h1{
+        font-size:60px;
+        text-align: center;
+        color:white;
+        
+        
+       }
+       .j h6{
+        text-align: center;
+        color: black;
+        background-color: white;
+        border-radius: 50px;
+
+       }
+       .j2{
+        color: white;
+       }
+       .j2 a{
+        text-decoration: none;
+        color: white;
+        font-size: 12px;
+       }
+       .j4 a{
+        text-decoration: none;
+        color: salmon;
+       }
+
+      .j3 input,.j3 textarea{
+        
+        background-color: rgb(106, 106, 106);
+        
+        
+      }
+      .k{
+        background-color: rgb(22, 22, 22);
+        
+      }
+      .k p{
+        background-color: rgb(28, 26, 26);
+        color: white;
+        margin-left: 20px;
+        margin-right: 20px;
+        text-align: center;
+        padding: 40px;
+
+      }
+      .k a{
+        color: salmon;
+        text-decoration: none;
+      }
+      .l{
+       
+        background-color: rgb(22, 22, 22);
+        color: white;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        line-height: 25px;
+        font-size: 20px;
+      }
+   
+      .l a{
+        color: salmon;
+        text-decoration: none;
+        text-align: right;
+      }
+      .l h4{
+        text-align: center;
+      }
+       .l p{
+        font-size:15px;
+        text-align: center;
+        }
+    .l h6{
+            
+        margin-left: 150px;
+    }
+   .e1 img{
+    float: left;
+    border-radius: 15px;
+   }
+   .e1{
+    line-height: 25px;
+   }
+   .f h3{
+    text-align: center;
+   }
+   .i h4{
+    text-align: center;
+   }
+   .i{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(20, 20, 29);
+    color: white;
+   }
+   .ii {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 10px;
+    background-color: rgb(20, 20, 29);
+    color: white;
+    
+
+   }
+   .i p{
+        text-align: left;
+   }
+   .i .i3{
+    background-color: rgb(20, 20, 29);
+   }
+    .i .i2{
+    background-color: rgb(26, 26, 34);
+   }
+    .i .i1{
+    background-color: rgb(35, 35, 41);
+   }
+
+
+   
+      
+      
+   

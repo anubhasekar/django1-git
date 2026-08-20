@@ -1,0 +1,57 @@
+*{
+            padding: 0%;
+            margin: 0%;
+        }
+        .a{
+            background-color: white;
+            color: rgb(60, 60, 82);
+           
+        }
+     
+        .a h1,.a h6{
+            
+            margin-left: 50px;
+            
+        }
+        .a table{
+            float: right;
+         
+            margin-right: 50px;
+                        
+        }
+        td{
+             border-right: 2px solid rgb(30, 30, 44);
+        }
+        .b{
+            color: white;
+            text-decoration: none;
+            background-color: rgb(30, 30, 44);
+            margin-right: 10px;
+            padding: 15px;
+            
+        }
+        .b a{
+            margin-left: 40px;
+            color: white;
+            text-decoration: none;
+            background-color: rgb(30, 30, 44);
+            /* padding: 5px; */
+            position: relative;
+        }
+        .b button{
+            position: absolute;
+            background-color: orange;
+            color: white;
+            width: 100px;
+            margin-left: 100px;
+        
+        }
+        .card-body{
+            text-align: center;
+            color: black;
+            text-decoration: none;
+        }
+/* .d .card-title{
+    text-decoration: none;
+    color: black;
+} */

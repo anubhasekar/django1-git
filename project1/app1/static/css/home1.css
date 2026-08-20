@@ -1,0 +1,115 @@
+ 
+*{
+    padding: 0%;
+    margin: 0%;
+}   
+.a{
+    background-color: white;
+    color: rgb(60, 60, 82);    
+}
+.a h1,.a h6{     
+    margin-left: 50px;           
+}
+
+.a table {
+    /* border-right: 5px; */
+    margin-right: 50px;                      
+}
+.a tr{
+    float: right;
+}
+td{
+    border-right: 2px solid rgb(30, 30, 44);
+
+}
+.nav{
+    
+    color: white;
+    background-color: rgb(30, 30, 44);
+}
+.b{
+    display: inline;
+    text-decoration: none;
+    /* margin-right: 10px;
+    padding: 15px; */
+            
+}
+.b a{
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(30, 30, 44);
+    position: relative;
+ }
+.b button{
+    position: absolute;
+    background-color:#c18f59;
+    background-color: salmon;
+    color: white;
+    width: 100px;
+    /* padding-right: 10px; */     
+}
+
+.c{
+    top: 10px;
+}
+
+.f h6{
+    border-bottom: 2px solid salmon;
+}
+.f img:hover{
+    transform:scale(1.1)
+}
+.g img:hover{
+    transform: scale(1.1);
+}
+.h img:hover{
+    transform: scale(1.1);
+    
+}
+
+ /* .d .col:hover{
+    transform: scale(1.1);
+    display: block;
+            
+} */
+
+/* .d div{
+    animation:ani1 2s ease 1s 1s normal ; 
+}
+@keyframes ani1{
+    from{
+        .d div h6{
+        display: none;
+        }
+    }
+    to{
+        .d col:hover{
+            .d h6{
+                display: block;
+            }
+            
+        
+        } 
+
+    }
+}  */
+
+
+/* .d div{
+    animation:ani1 2s ease 1s 1s normal ; 
+}
+@keyframes ani1{
+    from{
+        .d div h6{
+        display: none;
+        }
+    }
+    to{
+        .d col:hover{
+            
+        
+        } 
+
+    }
+} */

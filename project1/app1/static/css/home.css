@@ -1,0 +1,296 @@
+
+        *{
+            padding: 0%;
+            margin: 0%;
+        }
+       
+        
+        .a{
+            background-color: white;
+            color: rgb(60, 60, 82);
+           
+        }
+      
+        .a h1,.a h6{
+            
+            margin-left: 50px;
+            
+        }
+        .a table{
+            float: right;
+            border-right: 5px;
+            margin-right: 50px;
+                        
+        }
+        td{
+             border-right: 2px solid rgb(30, 30, 44);
+        }
+        .b{
+            color: white;
+            text-decoration: none;
+            background-color: rgb(30, 30, 44);
+            margin-right: 10px;
+            padding: 15px;
+            
+        }
+        .b a{
+            margin-left: 40px;
+            color: white;
+            text-decoration: none;
+            background-color: rgb(30, 30, 44);
+            /* padding: 5px; */
+            position: relative;
+        }
+        .b button{
+            position: absolute;
+            background-color:salmon;
+            color: white;
+            width: 100px;
+            padding-right: 50px;
+            
+        }
+        /* .b2 select{
+            display: none;
+        } */
+       
+        .j3 button{
+
+            float: right;
+            background-color: salmon;
+            color: white;
+            padding: 5px;
+            margin-right: 100px;
+           
+        }
+        .d h4{
+            width: 200vh;
+            height: 250px;
+            background-color: rgb(30, 30, 44);
+            color: white;
+            text-align: center;
+            
+        }
+        .d {
+            display: flex;
+            gap: 1px;
+            flex-direction: row;
+            /* align-items: center; */
+            /* justify-content: space-around; */
+            flex-wrap: nowrap;
+        }
+        .e h3{
+            text-align: center;
+        }
+         .f{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 5px;
+            position: relative;
+        }
+        .f img{
+            width: 200px;
+            display: grid;
+            grid-template-areas:'a b c d';
+            
+            left: 20px;
+            right: 20px;
+            position: relative;
+        }
+        .f .f1 h3{
+            font-size: 10px;
+            color: white;
+            position: absolute;
+            text-align: center;
+            width: 155px;
+            top: 150px;
+            left: 42px;
+            height: 17px;
+            background-color:rgb(29, 29, 73); 
+            padding: 20px;
+            border: 3px solid salmon;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+
+        }
+        .f .f2 h3{
+            color: white;
+            font-size: 10px;
+            position: absolute;
+            text-align: center;
+            width: 155px;
+            top: 150px;
+            left: 245px;
+            height: 17px;
+            text-align: center;
+            background-color:rgb(29, 29, 73); 
+            padding: 20px;
+            border: 3px solid salmon;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+
+        }
+        .f .f3 h3{
+            color: white;
+            font-size: 10px;
+            position: absolute;
+            width: 155px;
+            top: 150px;
+            left: 453px;
+            height: 17px;
+            text-align: center;
+            background-color:rgb(29, 29, 73); 
+            padding: 20px;
+            border: 3px solid salmon;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+
+        }
+        .f .f4 h3{
+            color: white;
+            font-size: 10px;
+            position: absolute;
+            text-align: center;
+            width: 155px;
+            top: 150px;
+            left: 657px;
+            height: 25px;
+            background-color:rgb(29, 29, 73); 
+            padding: 20px;
+            border: 3px solid salmon;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+
+        }
+       
+        .g .g2{
+            
+            display: flex;
+            flex-direction: row;
+            gap: 0px;
+            
+        }
+        .g img{
+            width: 210px;
+        }
+       .g img:hover{
+            transform: scale(1.1);
+       }
+       .g .g1{
+        text-align: center;
+       }
+       .h .card{
+        justify-content: center;
+        text-align: justify;
+        margin: 20px;
+        left: 5px;
+        right: 5px;
+        border: none;
+       }
+       .h .card-container{
+            display: flex;
+            gap: none;
+            /* justify-content: center; */
+            /* flex-wrap: wrap; */
+            flex-direction: row;
+            margin-top: 100px;
+            
+       }
+       .h h3{
+        text-align: center;
+       }
+       .h .card img:hover{
+            transform: scale(1.1);
+       }
+       .j{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 10px;
+        padding: 10px;
+        background-color: rgb(28, 22, 22);
+        color: white;
+        
+       }
+       .j1 h1{
+        font-size:60px;
+        text-align: center;
+        color:white;
+        
+        
+       }
+       .j h6{
+        text-align: center;
+        color: black;
+        background-color: white;
+        border-radius: 50px;
+
+       }
+       .j2{
+        color: white;
+       }
+       .j2 a{
+        text-decoration: none;
+        color: white;
+        font-size: 12px;
+       }
+       .j4 a{
+        text-decoration: none;
+        color: salmon;
+       }
+
+      .j3 input,.j3 textarea{
+        
+        background-color: rgb(106, 106, 106);
+        
+        
+      }
+      .k{
+        background-color: rgb(22, 22, 22);
+        
+      }
+      .k p{
+        background-color: rgb(28, 26, 26);
+        color: white;
+        margin-left: 20px;
+        margin-right: 20px;
+        text-align: center;
+        padding: 40px;
+
+      }
+      .k a{
+        color: salmon;
+        text-decoration: none;
+      }
+      .l{
+       
+        background-color: rgb(22, 22, 22);
+        color: white;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        line-height: 25px;
+        font-size: 20px;
+      }
+   
+      .l a{
+        color: salmon;
+        text-decoration: none;
+        text-align: right;
+      }
+      .l h4{
+        text-align: center;
+      }
+       .l p{
+        font-size:15px;
+        text-align: center;
+        }
+    .l h6{
+            
+        margin-left: 150px;
+    }
+
+
+  
